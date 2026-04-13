@@ -1,0 +1,15 @@
+# Dart / Flutter generated files
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.flutter-creation-lock.json
+.packages
+pubspec.lock
+/build/
+
+# Pub cache (optional when running `flutter pub get`)
+/.pub-cache/
+
+# Coverage and documentation
+coverage/
+**/doc/api/
